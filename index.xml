@@ -6,8 +6,43 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:08:25 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Technical Deep Dive: Inside Ideogram&#39;s Rebuild—Serving a Flagship Model with DigitalOcean and AMD</title>
+      <link>/articles/article-2026-12-02-23091/</link>
+      <pubDate>Wed, 02 Dec 2026 21:08:25 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23091/</guid>
+      <description>🚀 Ideogram has successfully rebuilt its flagship model, transitioning from 3.0 to 4.0, using a new architecture and AMD’s MI350X GPUs on DigitalOcean. This 9.3-billion-parameter model enhances performance and efficiency. The migration from Google Cloud was driven by memory constraints and the need for newer hardware. By leveraging DigitalOcean&amp;rsquo;s infrastructure, Ideogram can now handle workloads more effectively. This collaboration highlights the importance of infrastructure in supporting&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Shader Model 6.10 is now in retail: AMD support for Agility SDK 1.621 and DirectStorage 1.4</title>
+      <link>/articles/article-2026-12-02-23090/</link>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23090/</guid>
+      <description>🚀 Microsoft has released DirectX 12 Agility SDK 1.621, introducing Shader Model 6.10 to retail. This update includes features like Linear Algebra and shader breakpoints. 🖥️ AMD&amp;rsquo;s new driver, Agility SDK Retail Edition 26.20.12.04, supports these features for select Radeon GPUs. 🔍 Additionally, DirectStorage 1.4 now offers Zstandard compression for game assets. For detailed driver compatibility, check Microsoft’s blog! #DirectX #ShaderModel #AMD #GamingNews #TechUpdates</description>
+    </item>
+    <item>
+      <title>TeamCity 2026.3: AI in Builds, Multinode Caches, Pipelines Enhancements, and More</title>
+      <link>/articles/article-2026-12-02-23092/</link>
+      <pubDate>Wed, 02 Dec 2026 19:42:49 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23092/</guid>
+      <description>🚀 TeamCity 2026.3 is now available! This update integrates AI agents into builds, supports multinode caches, and automates security patch installations. Pipelines have been enhanced with new build steps, execution timeouts, and automatic pull request branch detection. The build Overview tab and diff viewer have also been improved. For a complete list of updates, check the documentation! #TeamCity #SoftwareDevelopment #AI #DevOps #Pipelines</description>
+    </item>
+    <item>
+      <title>The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation</title>
+      <link>/articles/article-2026-12-02-23088/</link>
+      <pubDate>Wed, 02 Dec 2026 18:57:05 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23088/</guid>
+      <description>Developers often recommend tools that may seem boring because they perform reliably. Liam Bollmann-Dodd from SlashData highlights this trend in the CNCF’s Tech Radar report. At KubeCon + CloudNativeCon, he noted that while many developers rely on these tools, opinions change when asked about their place in a tech stack. Additionally, AI adoption is higher among cloud-native developers, indicating familiarity with cloud components. Teams with clear platform strategies tend to integrate AI&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Join the conversation: Modernizing Transportation Infrastructure with AI</title>
+      <link>/articles/article-2026-12-02-23089/</link>
+      <pubDate>Wed, 02 Dec 2026 18:42:54 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23089/</guid>
+      <description>Join Cisco and ITS International to explore how AI can modernize transportation infrastructure. The discussion will focus on bridging the gap between old transit systems and new AI technologies to create smarter, safer urban environments. Don&amp;rsquo;t miss this opportunity to learn about innovations in transportation! 🚀🏙️ #Transportation #AI #SmartCities #Infrastructure #Cisco</description>
+    </item>
     <item>
       <title>Boost Protein Expression and Predict Variant Effects with CodonFM 5B</title>
       <link>/articles/article-2026-12-02-23086/</link>
@@ -37,11 +72,25 @@
       <description>🌐 Agentic AI is transforming scientific research! Researchers can now present complex hypotheses in natural language and rely on autonomous agents to manage tasks, simulations, and evaluations. This shift enhances efficiency and accuracy in lengthy workflows. NVIDIA Nemotron for Science is a new suite of tools designed to tackle these challenges. It includes the customizable Nemotron 3.5 Super VL model and the Litmus-Bench V2.0 dataset for evaluating AI models in chemistry. These innovations&amp;hellip;</description>
     </item>
     <item>
+      <title>TeamCity 2026.2.3 and 2026.1.7 Bug-fixes</title>
+      <link>/articles/article-2026-12-02-23093/</link>
+      <pubDate>Wed, 02 Dec 2026 16:33:34 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23093/</guid>
+      <description>🚀 TeamCity has released bug-fix updates 2026.2.3 and 2026.1.7 for On-Premises servers. These updates address various issues, including security vulnerabilities and performance enhancements. Key fixes include issues with backup imports, clean-up processes, and agent pool IDs. 🔒 Upgrading is highly recommended to ensure your instance remains secure and efficient. For full details, check the release notes on JetBrains’ website. #TeamCity #SoftwareUpdate #Security #Performance #DevOps</description>
+    </item>
+    <item>
       <title>DigitalOcean Secrets Manager is now generally available: Manage application credentials in one place</title>
       <link>/articles/article-2026-12-02-23087/</link>
       <pubDate>Wed, 02 Dec 2026 16:30:39 +0000</pubDate>
       <guid>/articles/article-2026-12-02-23087/</guid>
       <description>🚀 DigitalOcean Secrets Manager is now generally available! This tool allows you to manage application credentials in one central location. It integrates with DigitalOcean Kubernetes, enabling your pods to read secrets directly as files. You can update credentials independently, maintaining efficient workflows without rebuilding applications. Access control is streamlined through DigitalOcean IAM, ensuring security as your team grows. Start managing your secrets today! 🔑 #DigitalOcean&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Critical Security Issue Affecting TeamCity On-Premises (CVE-2026-136858): Update to 2026.1.7, 2026.2.3, or 2026.3 Now</title>
+      <link>/articles/article-2026-12-02-23094/</link>
+      <pubDate>Wed, 02 Dec 2026 16:25:43 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23094/</guid>
+      <description>🚨 A critical security vulnerability (CVE-2026-136858) has been found in TeamCity On-Premises. An unauthenticated attacker could impersonate an authorized build agent, intercept builds, and access sensitive information. All versions are affected. Updates are available in versions 2026.1.7, 2026.2.3, and 2026.3. If unable to update, a security patch plugin is also provided. TeamCity Cloud customers are not affected and need not take action. #CyberSecurity #TeamCity #VulnerabilityAlert&amp;hellip;</description>
     </item>
     <item>
       <title>Secure, Scalable, and Under Your Control: The Case for Sovereign Resilience</title>

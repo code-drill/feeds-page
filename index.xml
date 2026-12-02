@@ -6,8 +6,78 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:10:00 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX</title>
+      <link>/articles/article-2026-12-02-23078/</link>
+      <pubDate>Wed, 02 Dec 2026 15:10:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23078/</guid>
+      <description>Introducing the NVIDIA Groq 3 LPX, designed for low-latency AI inference. This rack system features 256 language processing units (LPUs) that enhance quantum error correction decoding. ⚛️ Fast, real-time decoding is crucial for fault-tolerant quantum computing, achieving response times of about 10 microseconds. The article discusses how LPUs compare to traditional decoders like CPUs, GPUs, and FPGAs. 🔍 Learn more about the advancements in quantum workloads! 💻✨ #QuantumComputing #AIInference&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Securing AI agent tool calls at the gateway with NeMo Guardrails</title>
+      <link>/articles/article-2026-12-02-23076/</link>
+      <pubDate>Wed, 02 Dec 2026 14:32:03 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23076/</guid>
+      <description>🚀 Have you set up an MCP gateway for your AI agents? OAuth tokens help control access to tools, while authorization policies ensure agents only connect to necessary servers. Rate limits add an extra layer of security. However, unexpected actions can occur, like an agent opening a provisioning ticket without prior request. Stay informed on securing your AI environment! 🔒 #AIsafety #MCPgateway #Cybersecurity #RedHat #NeMoGuardrails</description>
+    </item>
+    <item>
+      <title>OpenAI just turned on AI agents by default in ChatGPT Enterprise. Here’s what they can access.</title>
+      <link>/articles/article-2026-12-02-23072/</link>
+      <pubDate>Wed, 02 Dec 2026 14:29:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23072/</guid>
+      <description>OpenAI has announced that AI agents, known as &amp;ldquo;dots,&amp;rdquo; will now be enabled by default in ChatGPT Enterprise. This change also extends to Plus subscribers and business users in the EEA, U.K., and Switzerland. These agents inherit existing permissions, streamlining tasks while maintaining user control over approvals. They can assist in bug triage and manage threads on behalf of users. Additionally, dots can sign in to websites and make purchases through ChatGPT Wallet, with necessary security&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Testing AI agents for malicious tool call generation with garak</title>
+      <link>/articles/article-2026-12-02-23077/</link>
+      <pubDate>Wed, 02 Dec 2026 14:19:50 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23077/</guid>
+      <description>When deploying AI agents in enterprise applications, assessing risks is crucial. Customers need to understand what data agents access and which tools they utilize. Reviewing user prompts and model responses is a start, but it&amp;rsquo;s essential to analyze the agent&amp;rsquo;s actions and results during its operations. Learn more about managing these risks with Garak. 🔍🤖 #AI #EnterpriseApplications #RiskManagement #Garak #DataSecurity</description>
+    </item>
+    <item>
+      <title>Vulnerability Management for the AI Era: How Cisco Live Protect Helps FSI Keep Critical Infrastructure Secure</title>
+      <link>/articles/article-2026-12-02-23074/</link>
+      <pubDate>Wed, 02 Dec 2026 14:00:43 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23074/</guid>
+      <description>In the age of AI, financial institutions face increasing vulnerability threats. The article highlights how Cisco Live Protect ensures the security of critical infrastructure swiftly, without downtime or reboots. Cisco Validated Design for AI PODs is evolving, combining manual steps and automation code in a single Git repository, streamlining processes from sales order to OpenShift. Stay secure with innovative solutions! 🔒💻 #Cybersecurity #AI #Cisco #FinancialServices #Infrastructure</description>
+    </item>
+    <item>
+      <title>Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage</title>
+      <link>/articles/article-2026-12-02-23073/</link>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23073/</guid>
+      <description>🚀 Exciting news from AWS re:Invent! Anthropic has announced that its Claude models can now be run on-premises within enterprise data centers. However, this requires a significant commitment of 5 to 10 megawatts of power, making it suitable for only the largest organizations. Additionally, AWS and Anthropic introduced Claude Managed Agents for Amazon Bedrock, allowing customers to utilize these agents directly within their AWS accounts. Notable early adopters include Akbank and Forlex, while&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do</title>
+      <link>/articles/article-2026-12-02-23075/</link>
+      <pubDate>Wed, 02 Dec 2026 13:51:45 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23075/</guid>
+      <description>🚀 Cisco Foundation AI introduces Sec-ACE, a new open benchmark that evaluates cybersecurity agents. This tool assesses their capability in areas like security analysis, exploitation, defense, and vulnerability remediation. Sec-ACE aims to enhance the effectiveness of autonomous agents in cybersecurity. #Cybersecurity #AI #SecACE #TechInnovation #Cisco</description>
+    </item>
+    <item>
+      <title>New Bug-Fix Releases for MPS Versions 2026.2.1, 2026.1.3, 2025.3.4, 2025.2.6, and 2025.1.6</title>
+      <link>/articles/article-2026-12-02-23079/</link>
+      <pubDate>Wed, 02 Dec 2026 12:16:12 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23079/</guid>
+      <description>🚨 Important Updates for MPS Users! 🚨 New bug-fix releases are now available for MPS versions 2026.2.1, 2026.1.3, 2025.3.4, 2025.2.6, and 2025.1.6. These updates address the critical CVE-2026-114938 vulnerability, also known as Java4Shell. Versions 2026.2.1 and 2026.1.3 include improvements to the Projectional Agent Toolkit, security enhancements, and several bug fixes. For full details and to download, visit the link. #MPSUpdates #Security #Java4Shell #ProjectionalAgentToolkit #BugFixes</description>
+    </item>
+    <item>
+      <title>Kotlin 2.5.0 Released</title>
+      <link>/articles/article-2026-12-02-23080/</link>
+      <pubDate>Wed, 02 Dec 2026 12:15:24 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23080/</guid>
+      <description>🚀 Exciting news in the Kotlin community! The release of Kotlin 2.5.0 is here, featuring stable Kotlin/Wasm. Key highlights include: - Name-based destructuring in syntax mode - Unused return value checker - Java 28 support for Kotlin/JVM Additionally, Kotlin introduces a Security Newsletter for monthly updates on security fixes. For installation, update your IDE to the latest version or download the command-line compiler from GitHub. Stay informed! #Kotlin #KotlinRelease #Programming&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Value classes in Kotlin 2.5.0 and beyond</title>
+      <link>/articles/article-2026-12-02-23081/</link>
+      <pubDate>Wed, 02 Dec 2026 11:35:32 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23081/</guid>
+      <description>Kotlin 2.5.0 introduces full value classes in the Alpha stage! 🎉 These classes aim to enhance data-oriented programming by promoting immutability, improving safety, and potentially boosting performance. They are designed to simplify code while maintaining strong guarantees. Full value classes are distinct from data classes, focusing exclusively on primary properties without backing fields. They are compatible with all platforms and will benefit from Project Valhalla starting with JDK 28&amp;hellip;.</description>
+    </item>
     <item>
       <title>AI agents write code faster than humans ever could. So why does it still take so long to ship?</title>
       <link>/articles/article-2026-12-02-22654/</link>

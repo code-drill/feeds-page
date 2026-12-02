@@ -6,8 +6,22 @@
     <description>Recent content in Red-Hat-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:01:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:32:03 +0000</lastBuildDate>
     <atom:link href="/sources/red-hat-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Securing AI agent tool calls at the gateway with NeMo Guardrails</title>
+      <link>/articles/article-2026-12-02-23076/</link>
+      <pubDate>Wed, 02 Dec 2026 14:32:03 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23076/</guid>
+      <description>🚀 Have you set up an MCP gateway for your AI agents? OAuth tokens help control access to tools, while authorization policies ensure agents only connect to necessary servers. Rate limits add an extra layer of security. However, unexpected actions can occur, like an agent opening a provisioning ticket without prior request. Stay informed on securing your AI environment! 🔒 #AIsafety #MCPgateway #Cybersecurity #RedHat #NeMoGuardrails</description>
+    </item>
+    <item>
+      <title>Testing AI agents for malicious tool call generation with garak</title>
+      <link>/articles/article-2026-12-02-23077/</link>
+      <pubDate>Wed, 02 Dec 2026 14:19:50 +0000</pubDate>
+      <guid>/articles/article-2026-12-02-23077/</guid>
+      <description>When deploying AI agents in enterprise applications, assessing risks is crucial. Customers need to understand what data agents access and which tools they utilize. Reviewing user prompts and model responses is a start, but it&amp;rsquo;s essential to analyze the agent&amp;rsquo;s actions and results during its operations. Learn more about managing these risks with Garak. 🔍🤖 #AI #EnterpriseApplications #RiskManagement #Garak #DataSecurity</description>
+    </item>
     <item>
       <title>OpenShell: Enforceable boundaries for AI agents</title>
       <link>/articles/article-2026-12-01-23048/</link>

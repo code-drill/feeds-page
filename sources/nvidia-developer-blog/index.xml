@@ -6,8 +6,22 @@
     <description>Recent content in Nvidia-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="/sources/nvidia-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
+      <link>/articles/article-2026-12-03-23112/</link>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23112/</guid>
+      <description>🚀 NVIDIA CUDA Tile simplifies GPU kernel development by allowing operations on tiles instead of individual threads. With CUDA 13.5, tile kernels can now call SIMT library functions directly, eliminating the need for intermediate global memory exchanges. This integration enhances efficiency in applications. Learn how to implement these calls in Python and C++, and explore the benefits of combining tile code with SIMT libraries. #NVIDIA #CUDATile #GPU #Programming #TechUpdates</description>
+    </item>
+    <item>
+      <title>How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</title>
+      <link>/articles/article-2026-12-03-23113/</link>
+      <pubDate>Thu, 03 Dec 2026 17:56:44 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23113/</guid>
+      <description>🚀 Validate your AI factory software stack before hardware delivery! NVIDIA Mokka lets teams test GPU stacks without physical GPUs. By using the NVIDIA DSX Air simulation platform, you can validate configurations and rehearse operations. Key questions include GPU operator validation, node reporting, and ResourceClaims functionality. Learn how Mokka simulates GPU infrastructure, enabling effective software testing. #NVIDIA #AIFactory #GPUValidation #TechInnovation #Kubernetes</description>
+    </item>
     <item>
       <title>Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo</title>
       <link>/articles/article-2026-12-03-23105/</link>

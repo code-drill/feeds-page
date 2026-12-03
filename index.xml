@@ -6,8 +6,57 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
+      <link>/articles/article-2026-12-03-23112/</link>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23112/</guid>
+      <description>🚀 NVIDIA CUDA Tile simplifies GPU kernel development by allowing operations on tiles instead of individual threads. With CUDA 13.5, tile kernels can now call SIMT library functions directly, eliminating the need for intermediate global memory exchanges. This integration enhances efficiency in applications. Learn how to implement these calls in Python and C++, and explore the benefits of combining tile code with SIMT libraries. #NVIDIA #CUDATile #GPU #Programming #TechUpdates</description>
+    </item>
+    <item>
+      <title>How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</title>
+      <link>/articles/article-2026-12-03-23113/</link>
+      <pubDate>Thu, 03 Dec 2026 17:56:44 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23113/</guid>
+      <description>🚀 Validate your AI factory software stack before hardware delivery! NVIDIA Mokka lets teams test GPU stacks without physical GPUs. By using the NVIDIA DSX Air simulation platform, you can validate configurations and rehearse operations. Key questions include GPU operator validation, node reporting, and ResourceClaims functionality. Learn how Mokka simulates GPU infrastructure, enabling effective software testing. #NVIDIA #AIFactory #GPUValidation #TechInnovation #Kubernetes</description>
+    </item>
+    <item>
+      <title>“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes</title>
+      <link>/articles/article-2026-12-03-23108/</link>
+      <pubDate>Thu, 03 Dec 2026 17:54:51 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23108/</guid>
+      <description>🚀 Jesse Butler, a principal product manager at Amazon EKS, shares insights from KubeCon. He highlights the importance of Kubernetes in managing AI agents while emphasizing that &amp;ldquo;boring software&amp;rdquo; is beneficial for stability. Butler discusses how Kubernetes allows flexibility for developers and the community&amp;rsquo;s efforts in enhancing capabilities through shared standards. He also notes challenges like resource discovery and the potential for collaborative solutions in the Kubernetes ecosystem&amp;hellip;.</description>
+    </item>
+    <item>
+      <title>The Pulse: Is Amazon’s writing culture collapsing because of AI?</title>
+      <link>/articles/article-2026-12-03-23107/</link>
+      <pubDate>Thu, 03 Dec 2026 17:49:30 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23107/</guid>
+      <description>Amazon&amp;rsquo;s renowned writing culture is facing challenges due to the rise of AI-generated documents. 📝 Former engineer Steve Huynh warns that the authenticity of the “six-pager” format is eroding as AI takes over, leading to concerns about decision-making quality. Meetings that once emphasized deep reading and critical thinking may shift towards AI reliance, potentially impacting Amazon&amp;rsquo;s culture. #Amazon #AICulture #Technology #DecisionMaking #Engineering</description>
+    </item>
+    <item>
+      <title>Nvidia’s next Nemotron models are built for coding agents that never clock out</title>
+      <link>/articles/article-2026-12-03-23109/</link>
+      <pubDate>Thu, 03 Dec 2026 17:32:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23109/</guid>
+      <description>🚀 Nvidia has announced the upcoming Nemotron 4 Super, set for early 2027, designed for coding agents that operate continuously. These new models promise improved speed and throughput for long coding sessions, supporting tasks across coding, mathematics, and multilingual work. Nvidia highlights a new architecture that enhances performance while cutting compute demands by up to 90% using a sparse attention transformer technique. Stay tuned for more updates on the Ultra and Lightning variants!&amp;hellip;</description>
+    </item>
+    <item>
+      <title>ScyllaDB on where AI agent workloads break databases</title>
+      <link>/articles/article-2026-12-03-23110/</link>
+      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23110/</guid>
+      <description>In the evolving landscape of AI workloads, organizations are facing increased demands on their cloud infrastructure. Databases are particularly affected, leading to longer query times and performance issues. Tzach Livyatan from ScyllaDB highlights that most database failures show early warning signs. As request volumes rise, costs and latency can increase, prompting teams to scale their databases, which may further slow down performance. Key factors driving this load include agent memory&amp;hellip;</description>
+    </item>
+    <item>
+      <title>What it takes to make a platform agent-ready, according to Webflow’s CTO</title>
+      <link>/articles/article-2026-12-03-23111/</link>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23111/</guid>
+      <description>Webflow’s CTO, Utkarsh Sengar, discusses the complexities of making platforms agent-ready. AI agents can update web pages, but human review is still crucial for code safety and functionality. Different types of changes require varying levels of scrutiny. Webflow&amp;rsquo;s Model Context Protocol (MCP) enables agents to operate within user permissions, ensuring safe code release through methods like shadow testing. #Webflow #AIAgents #TechInnovation #WebDevelopment #CodeSafety</description>
+    </item>
     <item>
       <title>Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo</title>
       <link>/articles/article-2026-12-03-23105/</link>

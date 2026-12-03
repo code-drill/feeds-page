@@ -6,8 +6,15 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
+      <link>/articles/article-2026-12-03-23112/</link>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23112/</guid>
+      <description>🚀 NVIDIA CUDA Tile simplifies GPU kernel development by allowing operations on tiles instead of individual threads. With CUDA 13.5, tile kernels can now call SIMT library functions directly, eliminating the need for intermediate global memory exchanges. This integration enhances efficiency in applications. Learn how to implement these calls in Python and C++, and explore the benefits of combining tile code with SIMT libraries. #NVIDIA #CUDATile #GPU #Programming #TechUpdates</description>
+    </item>
     <item>
       <title>Deploying a sealed image mode system on AWS with secure boot</title>
       <link>/articles/article-2026-12-03-23102/</link>

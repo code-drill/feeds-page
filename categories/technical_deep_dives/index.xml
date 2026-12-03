@@ -16,6 +16,13 @@
       <description>🚀 NVIDIA CUDA Tile simplifies GPU kernel development by allowing operations on tiles instead of individual threads. With CUDA 13.5, tile kernels can now call SIMT library functions directly, eliminating the need for intermediate global memory exchanges. This integration enhances efficiency in applications. Learn how to implement these calls in Python and C++, and explore the benefits of combining tile code with SIMT libraries. #NVIDIA #CUDATile #GPU #Programming #TechUpdates</description>
     </item>
     <item>
+      <title>Running Inkling-2-Mini with 500k context on a 16 GB GPU</title>
+      <link>/articles/article-2026-12-03-23119/</link>
+      <pubDate>Thu, 03 Dec 2026 17:33:20 +0000</pubDate>
+      <guid>/articles/article-2026-12-03-23119/</guid>
+      <description>🚀 Thinking Machines has introduced the Inkling-2-Mini, a Mixture-of-Experts model with 26.4B total parameters. This model performs between Qwen3.6-27B and Qwen3.8-27B and can run with a 500K-token context on a 16GB GPU. Early tests show promising speeds, achieving 4,067 tok/s on an RTX 4090. 💻 The setup is available for testing in Junie Local. Feedback is encouraged as the model is still in preview. #AI #MachineLearning #DeepLearning #GPU #Inkling2Mini</description>
+    </item>
+    <item>
       <title>Deploying a sealed image mode system on AWS with secure boot</title>
       <link>/articles/article-2026-12-03-23102/</link>
       <pubDate>Thu, 03 Dec 2026 14:01:33 +0000</pubDate>

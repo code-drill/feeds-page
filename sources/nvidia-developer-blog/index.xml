@@ -6,8 +6,22 @@
     <description>Recent content in Nvidia-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:49:23 +0000</lastBuildDate>
     <atom:link href="/sources/nvidia-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models</title>
+      <link>/articles/article-2026-12-04-23133/</link>
+      <pubDate>Fri, 04 Dec 2026 17:49:23 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23133/</guid>
+      <description>🚀 NVIDIA NIM Tuning enhances the deployment of open models by optimizing throughput and latency. Inference teams can now quickly get models into production by tuning key aspects like KV cache and batch sizes. This automated process can significantly reduce deployment time. With NIM, optimized microservices achieved up to 2x the output-token throughput compared to default settings. Learn more about the benchmarking methodology and tuning techniques used on NVIDIA GPUs. 🔍 #NVIDIA&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
+      <link>/articles/article-2026-12-04-23134/</link>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23134/</guid>
+      <description>Unlocking GPU Compute Efficiency is crucial for LLM training. This article introduces Tensor Flop Utilization (TFU) as a new way to measure Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) at scale. TFU uses GPU telemetry, making it easier to assess performance across large fleets of NVIDIA GPUs. MFU and HFU are essential metrics. MFU focuses on actual model performance, while HFU includes all executed FLOPs. Understanding these measurements can help improve training&amp;hellip;</description>
+    </item>
     <item>
       <title>Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</title>
       <link>/articles/article-2026-12-03-23112/</link>

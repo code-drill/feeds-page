@@ -6,8 +6,57 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:06:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:00:31 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Free Catalyst Switches. Real Ones.</title>
+      <link>/articles/article-2026-12-04-23129/</link>
+      <pubDate>Fri, 04 Dec 2026 18:00:31 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23129/</guid>
+      <description>🚀 Exciting news for developers! You can now reserve a physical Catalyst 9300 or 9200CX stack in the DevNet Sandbox at no cost. This allows you to test ASIC limits, PoE, and stacking, plus run a Docker container on the switch. Additionally, Cisco Validated Designs (CVDs) for AI PODs have evolved. They now include manual steps and automation code in a single Git repository, making implementation easier from sales order to OpenShift. #Cisco #DevNet #AI #Networking #TechUpdates</description>
+    </item>
+    <item>
+      <title>How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models</title>
+      <link>/articles/article-2026-12-04-23133/</link>
+      <pubDate>Fri, 04 Dec 2026 17:49:23 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23133/</guid>
+      <description>🚀 NVIDIA NIM Tuning enhances the deployment of open models by optimizing throughput and latency. Inference teams can now quickly get models into production by tuning key aspects like KV cache and batch sizes. This automated process can significantly reduce deployment time. With NIM, optimized microservices achieved up to 2x the output-token throughput compared to default settings. Learn more about the benchmarking methodology and tuning techniques used on NVIDIA GPUs. 🔍 #NVIDIA&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Being the bridge: Celebrating Cisco’s Community Impact Champions</title>
+      <link>/articles/article-2026-12-04-23130/</link>
+      <pubDate>Fri, 04 Dec 2026 17:00:29 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23130/</guid>
+      <description>🌟 Cisco’s Community Impact Champions are making a difference! These individuals organize volunteer events that connect colleagues with causes they care about. With the Time2Give program, employees have up to ten days to volunteer and access $10,000 in matching donations. Together, they bridge community needs with support. 🤝✨ #Cisco #CommunityImpact #Volunteer #Purpose #Teamwork</description>
+    </item>
+    <item>
+      <title>DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place</title>
+      <link>/articles/article-2026-12-04-23087/</link>
+      <pubDate>Fri, 04 Dec 2026 16:11:04 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23087/</guid>
+      <description>🚀 DigitalOcean Secrets Manager is now generally available! This tool allows you to manage application credentials in one central location. It integrates with DigitalOcean Kubernetes, enabling your pods to read secrets directly as files. You can update credentials independently, maintaining efficient workflows without rebuilding applications. Access control is streamlined through DigitalOcean IAM, ensuring security as your team grows. Start managing your secrets today! 🔑 #DigitalOcean&amp;hellip;</description>
+    </item>
+    <item>
+      <title>GenSS: Generative supersampling for real-time path tracing</title>
+      <link>/articles/article-2026-12-04-23132/</link>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23132/</guid>
+      <description>Introducing GenSS (Generative Supersampling), a new approach in real-time path tracing showcased at SIGGRAPH Asia 2026 by AMD Research. Unlike traditional models that start from random noise, GenSS utilizes the scene&amp;rsquo;s geometry and lighting to produce sharp, photorealistic frames with just 0.25 samples per pixel. This method minimizes the artifacts often seen in generative models and enhances image quality. GenSS represents ongoing research and aims to advance the field of real-time graphics&amp;hellip;.</description>
+    </item>
+    <item>
+      <title>Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization</title>
+      <link>/articles/article-2026-12-04-23134/</link>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23134/</guid>
+      <description>Unlocking GPU Compute Efficiency is crucial for LLM training. This article introduces Tensor Flop Utilization (TFU) as a new way to measure Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) at scale. TFU uses GPU telemetry, making it easier to assess performance across large fleets of NVIDIA GPUs. MFU and HFU are essential metrics. MFU focuses on actual model performance, while HFU includes all executed FLOPs. Understanding these measurements can help improve training&amp;hellip;</description>
+    </item>
+    <item>
+      <title>A Force Multiplier for the NOC: How MSPs Can Unlock Practical AgenticOps with Cisco IQ APIs</title>
+      <link>/articles/article-2026-12-04-23131/</link>
+      <pubDate>Fri, 04 Dec 2026 15:30:14 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23131/</guid>
+      <description>Unlocking the potential of Managed Service Providers (MSPs) is key in today&amp;rsquo;s fast-paced network environment. Cisco IQ for Partners offers a solution through AgenticOps, enabling proactive operations that help manage the overwhelming 4,100 daily alerts in enterprise networks. This approach allows MSPs to scale effectively without merely adding headcount. Additionally, there&amp;rsquo;s an opportunity to reserve physical Catalyst 9300 or 9200CX switches in the DevNet Sandbox for hands-on testing. #Cisco&amp;hellip;</description>
+    </item>
     <item>
       <title>Red Hat Advanced Cluster Management 5 multicluster observability add-on guide</title>
       <link>/articles/article-2026-12-04-23127/</link>
@@ -63,6 +112,20 @@
       <pubDate>Fri, 04 Dec 2026 08:31:16 +0000</pubDate>
       <guid>/articles/article-2026-12-04-23122/</guid>
       <description>🚨 Kotlin Ecosystem Security Digest #1 is here! This issue highlights important security fixes in Kotlin 2.5.0, Ktor, kotlinx.serialization, and kotlinx-io. Notably, a critical SQL injection fix in Exposed is included. Make sure to check the versions your projects use against the advisories to stay secure. For those needing immediate patches, Kotlin offers Long-Term Security Support for targeted fixes. #Kotlin #Security #SoftwareDevelopment #Ktor #Updates</description>
+    </item>
+    <item>
+      <title>GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing</title>
+      <link>/articles/article-2026-12-04-23135/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23135/</guid>
+      <description>🚀 Exciting news! GitLab has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing. This marks a significant achievement in their commitment to security. Gartner evaluated GitLab on its Ability to Execute and Completeness of Vision. This recognition follows their earlier placement as a Leader in DevSecOps Platforms. As AI becomes integral to coding, organizations are seeking a unified foundation for development, security, and AI operations. GitLab&amp;hellip;</description>
+    </item>
+    <item>
+      <title>How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock</title>
+      <link>/articles/article-2026-12-04-23136/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-04-23136/</guid>
+      <description>🚀 Organizations are increasingly self-hosting GitLab Duo capabilities to maintain control over AI adoption paths. Utilizing Amazon Bedrock allows access to AWS-hosted models while ensuring data security and compliance. 🔗 The AI Gateway connects GitLab, Amazon Bedrock, and AWS, requiring proper configuration across multiple surfaces: GitLab instance, AWS EC2, AWS IAM, and GitLab admin settings. 🔍 A detailed guide outlines prerequisites, setup steps, and common errors to help ensure a smooth&amp;hellip;</description>
     </item>
     <item>
       <title>OpenAI tested six AI models for safety — every one performed better in production</title>

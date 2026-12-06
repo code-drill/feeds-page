@@ -6,8 +6,29 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:30:00 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The migration pattern that turns rollback into a config change, not a fire drill</title>
+      <link>/articles/article-2026-12-06-23149/</link>
+      <pubDate>Sun, 06 Dec 2026 16:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-06-23149/</guid>
+      <description>Navigating data platform migrations comes with hidden challenges, especially the cost of a bad rollback. 📉 The article highlights that when rollback is expensive, teams often increase validation, extend parallel runs, and seek more approvals. These are rational responses to high stakes. However, the key to easing this burden lies in changing the migration approach. Instead of moving data and compute together, focus on migrating compute pointers. This shift can turn a costly rollback into a&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Try again, please: Why coding agents should go back and check their work.</title>
+      <link>/articles/article-2026-12-06-23150/</link>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-06-23150/</guid>
+      <description>Developers often rely on AI agents to assist with coding tasks. However, the effectiveness of these agents should be evaluated beyond just their first attempt. Databricks emphasizes the importance of a “Try Again” evaluation to measure how well agents can incorporate feedback and improve their work. This approach reflects real-world coding challenges and acknowledges that revisions are a common part of the development process. It’s essential for agents to demonstrate their ability to learn&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up</title>
+      <link>/articles/article-2026-12-06-23151/</link>
+      <pubDate>Sun, 06 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-06-23151/</guid>
+      <description>Camille Fournier emphasized the importance of context in system design during her keynote at the Monster Scale Summit. She shared a principle from architect Eliel Saarinen: always design by considering the larger context. This perspective applies to systems, where understanding interactions and organizational needs is crucial for effective scaling. Fournier identified three key contexts to consider: system interactions, business alignment, and historical trends. Optimizing without this&amp;hellip;</description>
+    </item>
     <item>
       <title>Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower</title>
       <link>/articles/article-2026-12-05-23144/</link>

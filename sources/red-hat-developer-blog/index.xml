@@ -6,8 +6,22 @@
     <description>Recent content in Red-Hat-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:01:45 +0000</lastBuildDate>
     <atom:link href="/sources/red-hat-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Layered defense in practice: How to reproduce kernel hardening and attack tests</title>
+      <link>/articles/article-2026-12-09-23211/</link>
+      <pubDate>Wed, 09 Dec 2026 14:01:45 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23211/</guid>
+      <description>In a recent article, researchers conducted post-exploitation attacks on two identical Red Hat Enterprise Linux 9.8 virtual machines. One machine was configured with RHEL&amp;rsquo;s security defaults and fapolicyd enabled (&amp;ldquo;hardened&amp;rdquo;), while the other had fapolicyd disabled and SELinux in permissive mode. The hardened setup successfully blocked all four attacks, whereas the permissive setup did not block any. Learn more about the effectiveness of layered defense in kernel hardening. 🔒💻 #CyberSecurity&amp;hellip;</description>
+    </item>
+    <item>
+      <title>AI agent audit trails: 4 questions for Fullsend observability</title>
+      <link>/articles/article-2026-12-09-23212/</link>
+      <pubDate>Wed, 09 Dec 2026 14:01:41 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23212/</guid>
+      <description>Discover how AI agent audit trails enhance observability in software development. Unlike human documentation, AI agents consistently log the reasoning behind changes, offering a clearer picture of decisions made. The article discusses the role of Fullsend, an open-source platform, in the autonomous development lifecycle (ADLC). Learn more about optimizing your development processes! 🤖📊 #AI #SoftwareDevelopment #OpenSource #Fullsend #DevOps</description>
+    </item>
     <item>
       <title>I built a tiny LLM from scratch with an AI tutor</title>
       <link>/articles/article-2026-12-08-23178/</link>

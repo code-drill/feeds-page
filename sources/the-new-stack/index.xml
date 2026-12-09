@@ -6,8 +6,22 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:48:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:42:00 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The same AI model used nearly 3x more tokens — and the model wasn’t the reason</title>
+      <link>/articles/article-2026-12-09-23222/</link>
+      <pubDate>Wed, 09 Dec 2026 19:42:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23222/</guid>
+      <description>MiniMax&amp;rsquo;s recent report reveals that the same AI model can use nearly three times more tokens depending on the harness employed. 🔍 In their evaluation of eight agent harnesses across 230 tasks, they found significant differences in token consumption without impacting performance. For instance, Claude Code recorded the highest score while consuming 48.23 million tokens per task, whereas MiniMax Code used only 20.68 million. 📊 Notably, browser optimizations led to a considerable reduction in&amp;hellip;</description>
+    </item>
+    <item>
+      <title>A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half</title>
+      <link>/articles/article-2026-12-09-23223/</link>
+      <pubDate>Wed, 09 Dec 2026 18:43:12 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23223/</guid>
+      <description>Philipp Schmid, a Google DeepMind engineer, significantly streamlined his AI coding agent by reducing it from 16 tools and 12,400 tokens to just one Bash tool and 574 tokens. This simplification cut inference costs in half, averaging $2.33 per task. In his recent AI Engineer CODE talk, Schmid compared various agent harnesses, finding that the simpler configuration performed efficiently in coding tasks. He noted that as models evolve, they require less support from complex harnesses. Schmid&amp;rsquo;s&amp;hellip;</description>
+    </item>
     <item>
       <title>How Shopify fit a multiplayer 3D game into a 20 MB browser download</title>
       <link>/articles/article-2026-12-09-23214/</link>

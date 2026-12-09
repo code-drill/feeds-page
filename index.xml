@@ -6,8 +6,64 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:09:51 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+      <link>/articles/article-2026-12-09-23219/</link>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23219/</guid>
+      <description>🚀 The NVIDIA Collective Communication Library (NCCL) enhances multi-GPU and multi-node communication for NVIDIA systems. When communication issues arise, they often manifest as NCCL errors. Identifying the root cause can be challenging, whether it&amp;rsquo;s a GPU failure or application bugs. NCCL 2.32 introduces runtime diagnostics that help pinpoint these issues. Active diagnostics check the system during initialization, while RAS diagnostics run asynchronously to compare configurations across&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Your Agents Can Multitask. Can Your Staging Environment?</title>
+      <link>/articles/article-2026-12-09-23220/</link>
+      <pubDate>Wed, 09 Dec 2026 17:55:58 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23220/</guid>
+      <description>🚀 Review Apps offer a way to create disposable apps for each pull request, but they face limitations with traffic and integration. Heroku&amp;rsquo;s new XP CLI plugin aims to enhance this by allowing multiple branches to share a single staging URL, improving workflow for teams. Each branch can receive traffic based on specific routing rules. XP is experimental and meant for feedback. For installation and usage, visit the GitHub page. #Heroku #DevOps #ReviewApps #SoftwareDevelopment #TechInnovation</description>
+    </item>
+    <item>
+      <title>How Shopify fit a multiplayer 3D game into a 20 MB browser download</title>
+      <link>/articles/article-2026-12-09-23214/</link>
+      <pubDate>Wed, 09 Dec 2026 17:48:51 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23214/</guid>
+      <description>🚀 Shopify has successfully developed a multiplayer 3D skateboarding game that fits into a 20 MB browser download. This project faced several challenges: managing download size, optimizing draw calls, and ensuring efficient GPU memory usage. Techniques needed to balance performance on desktop and mobile. The game, featured during Black Friday Cyber Monday, showcases real-time sales data and is built using three.js and React. It runs at 4K and 120 frames per second! 🎮🌍 #Shopify #WebDevelopment&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Secure Connectivity: Cisco Secure Access and Amazon VPC SSE connect</title>
+      <link>/articles/article-2026-12-09-23217/</link>
+      <pubDate>Wed, 09 Dec 2026 17:00:06 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23217/</guid>
+      <description>🚀 Cisco Secure Access and Amazon VPC SSE connect are joining forces to enhance global connectivity and security for users and applications across various environments. 🔧 The collaboration allows for faster network OS upgrades, reducing patching times from months to just days for over 60,000 devices through automation and AI. 🌐 This integration aims to streamline operations and improve security for distributed networks. #Cisco #AmazonWebServices #NetworkSecurity #CloudConnectivity #Automation</description>
+    </item>
+    <item>
+      <title>Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.</title>
+      <link>/articles/article-2026-12-09-23215/</link>
+      <pubDate>Wed, 09 Dec 2026 16:58:32 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23215/</guid>
+      <description>🚀 JetBrains is taking a significant step by integrating AI agents into Slack for software development. Their new AI agent, Kite, aims to enhance coordination within engineering teams. Kite operates directly in Slack, utilizing team conversations and resources to handle engineering tasks autonomously or upon request. Teams can customize Kite&amp;rsquo;s access and responsibilities. Slack is becoming a key platform for AI in development, with other companies like Anthropic and Vercel also introducing&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Inside Ukraine’s blueprint for safe, secure hybrid education</title>
+      <link>/articles/article-2026-12-09-23218/</link>
+      <pubDate>Wed, 09 Dec 2026 16:40:52 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23218/</guid>
+      <description>Cisco is enhancing hybrid education in Ukraine through partnerships with schools and local governments. This initiative aims to strengthen the learning environment and improve student experiences. The effort aligns with Cisco&amp;rsquo;s sustainability strategy, focusing on efficient infrastructure and resilient communities. #HybridLearning #Education #Sustainability #Cisco #Ukraine 📚🌍✨</description>
+    </item>
+    <item>
+      <title>Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code</title>
+      <link>/articles/article-2026-12-09-23221/</link>
+      <pubDate>Wed, 09 Dec 2026 16:00:03 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23221/</guid>
+      <description>🚀 Exciting news for iOS developers! Swift export is now in Beta with Kotlin 2.5.0. This feature transforms shared Kotlin code into a Swift API, eliminating the Objective-C layer. Developers can now use familiar Swift constructs like &lt;code&gt;try await&lt;/code&gt; for suspending functions and flows. Beta phase means it&amp;rsquo;s ready for real projects, and your feedback can shape future updates. Documentation and migration resources are available to help get started. #Kotlin #SwiftExport #iOSDevelopment #Multiplatform&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Your Java 8 app can keep getting patches. Do you need to upgrade yet?</title>
+      <link>/articles/article-2026-12-09-23216/</link>
+      <pubDate>Wed, 09 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23216/</guid>
+      <description>🌐 Java teams are on alert following the recent Java4Shell vulnerability. With Red Hat ending full support for OpenJDK 8, teams must assess their next steps. Options include extended support, switching to another maintained OpenJDK 8 build, or upgrading to a newer Java version. Choosing to migrate can surface compatibility issues, so production validation is essential. Remember, while the codebase may be common, the rest varies by provider. 🛠️🔍 #Java8 #OpenJDK #SoftwareSecurity #JavaMigration&amp;hellip;</description>
+    </item>
     <item>
       <title>Your acquisition closed. Its cloud accounts are now your problem.</title>
       <link>/articles/article-2026-12-09-23208/</link>

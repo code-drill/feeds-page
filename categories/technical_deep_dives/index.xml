@@ -6,8 +6,22 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:09:51 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Solve NCCL Communication Issues Faster with Runtime Diagnostics</title>
+      <link>/articles/article-2026-12-09-23219/</link>
+      <pubDate>Wed, 09 Dec 2026 18:09:51 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23219/</guid>
+      <description>🚀 The NVIDIA Collective Communication Library (NCCL) enhances multi-GPU and multi-node communication for NVIDIA systems. When communication issues arise, they often manifest as NCCL errors. Identifying the root cause can be challenging, whether it&amp;rsquo;s a GPU failure or application bugs. NCCL 2.32 introduces runtime diagnostics that help pinpoint these issues. Active diagnostics check the system during initialization, while RAS diagnostics run asynchronously to compare configurations across&amp;hellip;</description>
+    </item>
+    <item>
+      <title>How Shopify fit a multiplayer 3D game into a 20 MB browser download</title>
+      <link>/articles/article-2026-12-09-23214/</link>
+      <pubDate>Wed, 09 Dec 2026 17:48:51 +0000</pubDate>
+      <guid>/articles/article-2026-12-09-23214/</guid>
+      <description>🚀 Shopify has successfully developed a multiplayer 3D skateboarding game that fits into a 20 MB browser download. This project faced several challenges: managing download size, optimizing draw calls, and ensuring efficient GPU memory usage. Techniques needed to balance performance on desktop and mobile. The game, featured during Black Friday Cyber Monday, showcases real-time sales data and is built using three.js and React. It runs at 4K and 120 frames per second! 🎮🌍 #Shopify #WebDevelopment&amp;hellip;</description>
+    </item>
     <item>
       <title>AI agent audit trails: 4 questions for Fullsend observability</title>
       <link>/articles/article-2026-12-09-23212/</link>

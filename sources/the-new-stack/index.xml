@@ -6,8 +6,78 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:50:21 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amazon ECR Public: One registry for free and premium container content</title>
+      <link>/articles/article-2026-12-10-23244/</link>
+      <pubDate>Thu, 10 Dec 2026 17:50:21 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23244/</guid>
+      <description>🚀 Amazon ECR Public now supports premium repositories, allowing developers to access both free and premium container images from a single registry. This integration simplifies the process, reducing the need for multiple credentials and lengthy procurement cycles. Teams can discover, evaluate, and pull premium images directly, enhancing security with Amazon Inspector scans. 🔒 Learn more about how this change benefits developers and platform teams! #AmazonECR #ContainerSecurity #DevOps&amp;hellip;</description>
+    </item>
+    <item>
+      <title>A few lines of Go made a payment outage worse. The clue was in the timing.</title>
+      <link>/articles/article-2026-12-10-23245/</link>
+      <pubDate>Thu, 10 Dec 2026 17:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23245/</guid>
+      <description>🚨 A recent analysis reveals that AI-assisted code led to difficulties during a payment outage. Many processes attempted to reclaim their work simultaneously, stressing the system. This highlighted the importance of understanding how concurrent retries can impact recovery. Key takeaways include refining automated recovery processes to avoid overwhelming shared resources. #TechInsights #PaymentSystems #AI #SoftwareDevelopment #RecoveryStrategies</description>
+    </item>
+    <item>
+      <title>Grafana’s new AI model is built to catch agents that quietly fail</title>
+      <link>/articles/article-2026-12-10-23246/</link>
+      <pubDate>Thu, 10 Dec 2026 17:23:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23246/</guid>
+      <description>🚀 Grafana has introduced O11y-1 Flash, a new AI model designed for observability data. This model is part of a trend where smaller, dedicated AI models are becoming more cost-effective for specific tasks. Companies like Shopify and Uber are already leveraging similar technology for product searches and recommendations. Grafana’s new model allows users to maintain private telemetry while utilizing AI, with the weights available for adaptation under the Apache 2.0 license. Gavel-1, a series of&amp;hellip;</description>
+    </item>
+    <item>
+      <title>One question, many searches. It’s the economics of agentic retrieval.</title>
+      <link>/articles/article-2026-12-10-23247/</link>
+      <pubDate>Thu, 10 Dec 2026 17:19:35 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23247/</guid>
+      <description>In the evolving landscape of search, the traditional model of one question equating to one query is changing. Agents now conduct multiple searches simultaneously, reformulating queries and optimizing results in real-time. This shift raises new infrastructure considerations, focusing on the cost per successful retrieval rather than just query speed. Surprisingly, this metric is often overlooked by teams. Efforts must be made to track all resources consumed during the retrieval process for&amp;hellip;</description>
+    </item>
+    <item>
+      <title>AI agents now drive 80% of documentation traffic — and it’s changing how developers write</title>
+      <link>/articles/article-2026-12-10-23248/</link>
+      <pubDate>Thu, 10 Dec 2026 17:18:26 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23248/</guid>
+      <description>AI agents now drive 80% of documentation traffic, a significant rise from 12% last year. This shift is changing how developers approach writing documentation. 🖥️📄 Mintlify’s Autopilot keeps documentation updated as software evolves, ensuring AI agents have access to accurate information. As a result, teams are prioritizing completeness and clarity in their documents. 📊 With AI agents requiring fresh and detailed reference material, engineering teams must adapt their writing to meet these new&amp;hellip;</description>
+    </item>
+    <item>
+      <title>AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.</title>
+      <link>/articles/article-2026-12-10-23249/</link>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23249/</guid>
+      <description>AI is transforming the open source landscape. Recent interviews from AGNTCon and KubeCon reveal insights from tech leaders about this shift. They discuss how AI coding tools have increased contributions but also changed the meaning of &amp;ldquo;open&amp;rdquo; in models. Some maintainers now prefer feedback over code fixes, emphasizing collaboration. As AI continues to impact project management, leaders stress the need to adapt to new standards while maintaining quality. 🔗💻✨ #OpenSource #AI #TechTrends&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Relevance is your moat. Why limit AI agents to vector search?</title>
+      <link>/articles/article-2026-12-10-23250/</link>
+      <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23250/</guid>
+      <description>To effectively solve business problems, both intelligence and information are essential. AI models can be intelligent, but without access to up-to-date company data, their potential is limited. Companies hold unique insights about their operations, making information their competitive advantage. However, this advantage is only useful if it can be effectively utilized. Key aspects include comprehensiveness, freshness, recall accuracy, and ranking quality of information. #AI&amp;hellip;</description>
+    </item>
+    <item>
+      <title>The Google-style search box is holding your agents back. Here’s what comes next.</title>
+      <link>/articles/article-2026-12-10-23251/</link>
+      <pubDate>Thu, 10 Dec 2026 16:03:46 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23251/</guid>
+      <description>The traditional Google-style search box may not be the best tool for modern agents. 🖥️ According to Jon Bratseth, CEO of Vespa, replicating consumer search for agents limits their potential. Agents can perform better with advanced tools that allow for complex queries and data models. 🔍 Vespa&amp;rsquo;s agent-ready schema helps agents understand searchable fields for more precise results. Also, while vector search is important, it should be used wisely for indexing data. 📊 Learn more about optimizing&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Anthropic found a way to speed up Claude Code without a Rust rewrite</title>
+      <link>/articles/article-2026-12-10-23252/</link>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23252/</guid>
+      <description>🚀 Anthropic has introduced a new way to speed up Claude Code by compiling it directly to machine code using a Bun compiler. This method, detailed in the recent release of version 2.1.339, allows for significant improvements—47% less memory usage on macOS and a 50% faster startup on Linux. However, this early-access feature is not yet available to all users, as it remains in an experimental phase. For developers, this change aims to optimize performance and efficiency. #ClaudeCode&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill</title>
+      <link>/articles/article-2026-12-10-23253/</link>
+      <pubDate>Thu, 10 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23253/</guid>
+      <description>Alibaba recently introduced the Qwen4-35B-A3B model, which performs comparably or better than the Qwen3.8-27B on nearly all benchmarks. On DeepSWE, Qwen4-35B-A3B achieved a score of 61.8, while Qwen3.8-27B scored 42.2. In terms of cost, Qwen4-35B-A3B has a lower price point through API services, making it a more economical choice for developers. Both models were tested on various tasks, revealing interesting performance insights. #Alibaba #AI #MachineLearning #Qwen #TechNews 🤖💡📊</description>
+    </item>
     <item>
       <title>You still own the code your agent writes</title>
       <link>/articles/article-2026-12-10-23232/</link>

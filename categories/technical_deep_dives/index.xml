@@ -6,8 +6,36 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>You still own the code your agent writes</title>
+      <link>/articles/article-2026-12-10-23232/</link>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23232/</guid>
+      <description>When using agents to assist with coding, it’s crucial to remember that you still own the code they generate. 🖥️ A recent experience highlighted that while agents can help in crafting working prototypes, proper engineering practices are essential when moving to production. Choices made during initial development can significantly impact the final product. It&amp;rsquo;s important to distinguish between coding and engineering roles. Coding involves creating functional code, while engineering focuses on&amp;hellip;</description>
+    </item>
+    <item>
+      <title>MCP server trust badges in Red Hat OpenShift AI</title>
+      <link>/articles/article-2026-12-10-23236/</link>
+      <pubDate>Thu, 10 Dec 2026 14:02:18 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23236/</guid>
+      <description>🚀 Red Hat OpenShift AI introduces Model Context Protocol (MCP) server trust badges! In a shared cluster, the platform team successfully deploys the MCP server for monitoring pods and logs. A week later, the data engineering team enhances it by adding a MongoDB server for schema inspection in the analytics database. Stay updated on the latest in cluster management! 🔍💻 #RedHat #OpenShift #MCP #DataEngineering #CloudComputing</description>
+    </item>
+    <item>
+      <title>Multicluster operators: A distributed approach</title>
+      <link>/articles/article-2026-12-10-23237/</link>
+      <pubDate>Thu, 10 Dec 2026 14:02:16 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23237/</guid>
+      <description>Managing Kubernetes clusters presents numerous challenges, such as networking and disaster recovery. The traditional hub-and-spoke model can be effective but may lead to a single point of failure and struggles with scalability during high demand. Exploring a distributed approach to multicluster operators can help address these issues. #Kubernetes #CloudComputing #DevOps #Multicluster #ITManagement 🌐🔧📈</description>
+    </item>
+    <item>
+      <title>Prevent batch latency degradation on Red Hat OpenShift AI GPUs</title>
+      <link>/articles/article-2026-12-10-23238/</link>
+      <pubDate>Thu, 10 Dec 2026 14:02:15 +0000</pubDate>
+      <guid>/articles/article-2026-12-10-23238/</guid>
+      <description>🚀 Learn how to prevent batch latency degradation on Red Hat OpenShift AI GPUs! This article highlights three layers of control that ensure batch work does not interfere with interactive users. These include dispatch gates, router flow control, and per-request priority. Stay informed about optimizing your batch processes! #RedHat #OpenShift #AI #BatchProcessing #TechInsights</description>
+    </item>
     <item>
       <title>Building a RAG Pipeline for Semantic Code Search: A Developer Diary and Field Notes</title>
       <link>/articles/article-2026-12-10-23231/</link>

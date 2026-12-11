@@ -6,8 +6,15 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:30:00 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI-generated tests: When they verify and when they lie</title>
+      <link>/articles/article-2026-12-11-23273/</link>
+      <pubDate>Fri, 11 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-11-23273/</guid>
+      <description>AI-generated tests can sometimes pass while missing critical failures in applications. A recent experiment highlighted this issue when AI-created tests did not flag broken features in a sample app, leading to silent regressions. In contrast, using the Kane CLI testing tool, which interprets user journeys in plain English, successfully identified the issues. This distinction emphasizes the importance of asserting outcomes rather than just evidence. The key takeaway: Test assertions should&amp;hellip;</description>
+    </item>
     <item>
       <title>A few lines of Go made a payment outage worse. The clue was in the timing.</title>
       <link>/articles/article-2026-12-10-23245/</link>

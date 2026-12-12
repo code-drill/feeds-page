@@ -6,8 +6,15 @@
     <description>Recent content in DigitalOcean-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:01:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:08:43 +0000</lastBuildDate>
     <atom:link href="/sources/digitalocean-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Patching Kubernetes Without a Release: How DigitalOcean Closed CVE-2026-124275 Before Disclosure</title>
+      <link>/articles/article-2026-12-11-23282/</link>
+      <pubDate>Fri, 11 Dec 2026 21:08:43 +0000</pubDate>
+      <guid>/articles/article-2026-12-11-23282/</guid>
+      <description>DigitalOcean addressed a critical vulnerability in kube-apiserver (CVE-2026-124275) before its public disclosure. 🛡️ The security issue, discovered in early November, could allow unauthorized code execution. A patched version was rolled out by November 19, ensuring all customer clusters were secure by December 7. This involved a new build pipeline and collaboration across teams. For those using DOKS, ensure you are on a supported version to stay protected. #Kubernetes #CyberSecurity&amp;hellip;</description>
+    </item>
     <item>
       <title>Build, ship, and debug apps with DigitalOcean Harness Runtime and App Platform</title>
       <link>/articles/article-2026-12-09-23228/</link>

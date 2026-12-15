@@ -6,8 +6,15 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:48:10 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Agent swarm tool call latency adds up: How we cut overhead</title>
+      <link>/articles/article-2026-12-15-23325/</link>
+      <pubDate>Tue, 15 Dec 2026 16:48:10 +0000</pubDate>
+      <guid>/articles/article-2026-12-15-23325/</guid>
+      <description>In December 2026, DigitalOcean tested its Action Gateway against Composio and Nango for GitHub operations. Action Gateway demonstrated 58% less p95 latency overhead than Composio and 70% less than Nango. As agent swarms grow, slow tool calls can significantly impact performance. Action Gateway aims to minimize this latency by providing access to over 35,000 tools while ensuring security with credential isolation. Pricing starts at $0.10 per 1,000 tool calls. #DigitalOcean #ActionGateway&amp;hellip;</description>
+    </item>
     <item>
       <title>200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB</title>
       <link>/articles/article-2026-12-15-23304/</link>

@@ -6,8 +6,22 @@
     <description>Recent content in Red-Hat-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:02:19 +0000</lastBuildDate>
     <atom:link href="/sources/red-hat-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Trace slow vLLM requests with OpenTelemetry and Jaeger</title>
+      <link>/articles/article-2026-12-15-23310/</link>
+      <pubDate>Tue, 15 Dec 2026 14:02:19 +0000</pubDate>
+      <guid>/articles/article-2026-12-15-23310/</guid>
+      <description>Understanding the performance of your systems is crucial. The article discusses the importance of tracing slow inference requests using OpenTelemetry and Jaeger. It highlights the need to identify outlier requests, like the one that took 20 seconds while others were much faster. Platform admins, such as Andre, can use these tools to investigate and address potential issues effectively. #PerformanceMonitoring #OpenTelemetry #Jaeger #DataScience #TechInsights 🚀🔍📊</description>
+    </item>
+    <item>
+      <title>Manage the Red Hat OpenShift Virtualization 5 autopilot and prevent unplanned node reboots</title>
+      <link>/articles/article-2026-12-15-23311/</link>
+      <pubDate>Tue, 15 Dec 2026 14:02:16 +0000</pubDate>
+      <guid>/articles/article-2026-12-15-23311/</guid>
+      <description>Upgrading to Red Hat OpenShift Virtualization 5 may lead to changes in worker pool configurations and unexpected node reboots. 🚀 The OpenShift 5 Virtualization autopilot is now generally available and enabled by default. It introduces two MachineConfigs during the upgrade process. To manage this effectively, ensure you prepare swap storage, choose the configurations the autopilot will handle, and schedule rollouts during your maintenance windows. 🔧 #RedHat #OpenShift #Virtualization&amp;hellip;</description>
+    </item>
     <item>
       <title>Fleet-wide automation: Deploy Red Hat Ansible Automation Platform with Red Hat Advanced Cluster Management for Kubernetes governance</title>
       <link>/articles/article-2026-12-14-23286/</link>

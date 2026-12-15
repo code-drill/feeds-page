@@ -6,8 +6,22 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:30:00 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB</title>
+      <link>/articles/article-2026-12-15-23304/</link>
+      <pubDate>Tue, 15 Dec 2026 14:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-15-23304/</guid>
+      <description>Tiket.com, Indonesia&amp;rsquo;s largest online travel agency, faced significant challenges with their Postgres system, including 4-hour write delays and outages. This impacted real-time processing of billions of rows of data crucial for booking hotels and flights. To address these issues, their engineering team explored various optimization strategies before deciding to migrate to ScyllaDB, which significantly reduced write delays. Learn more about their journey and insights from the Monster Scale&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Trace slow vLLM requests with OpenTelemetry and Jaeger</title>
+      <link>/articles/article-2026-12-15-23310/</link>
+      <pubDate>Tue, 15 Dec 2026 14:02:19 +0000</pubDate>
+      <guid>/articles/article-2026-12-15-23310/</guid>
+      <description>Understanding the performance of your systems is crucial. The article discusses the importance of tracing slow inference requests using OpenTelemetry and Jaeger. It highlights the need to identify outlier requests, like the one that took 20 seconds while others were much faster. Platform admins, such as Andre, can use these tools to investigate and address potential issues effectively. #PerformanceMonitoring #OpenTelemetry #Jaeger #DataScience #TechInsights 🚀🔍📊</description>
+    </item>
     <item>
       <title>NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</title>
       <link>/articles/article-2026-12-14-23294/</link>

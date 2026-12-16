@@ -6,8 +6,29 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:21:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:31:40 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sandboxing and confidential computing for agents and models</title>
+      <link>/articles/article-2026-12-16-23343/</link>
+      <pubDate>Wed, 16 Dec 2026 14:31:40 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23343/</guid>
+      <description>Enterprise AI has evolved beyond a single trusted service. Platforms now utilize agents that can interact with various tools and networks. Additionally, they manage models containing proprietary data and sensitive traffic. Both agent and model workloads operate on shared resources like Kubernetes nodes and GPUs. 🔒🤖🌐 #EnterpriseAI #CloudComputing #Kubernetes #ConfidentialComputing #TechTrends</description>
+    </item>
+    <item>
+      <title>Sizing and securing Batch Gateway in Red Hat OpenShift AI</title>
+      <link>/articles/article-2026-12-16-23344/</link>
+      <pubDate>Wed, 16 Dec 2026 14:31:37 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23344/</guid>
+      <description>Discover the first article in a 3-part series on the batch gateway pipeline in Red Hat OpenShift AI. This article explains how the batch gateway ensures that batches can continue operating even if pod failures occur. Stay tuned for more insights in the upcoming parts! 🔗💻 #RedHat #OpenShift #AI #BatchProcessing #TechInsights</description>
+    </item>
+    <item>
+      <title>What does a container host actually need? The Bottlerocket approach</title>
+      <link>/articles/article-2026-12-16-23340/</link>
+      <pubDate>Wed, 16 Dec 2026 14:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23340/</guid>
+      <description>Containers simplify application deployment, but host systems still carry unnecessary weight. Traditional Linux distributions include components not needed for container hosting, complicating security and maintenance. Bottlerocket offers a streamlined solution, focusing solely on what a container host requires: the Linux kernel, an init system, a container runtime, and an orchestrator agent. This reduces complexity and enhances security. With Bottlerocket, you configure through an API, perform&amp;hellip;</description>
+    </item>
     <item>
       <title>AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done</title>
       <link>/articles/article-2026-12-15-23334/</link>

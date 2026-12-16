@@ -6,8 +6,29 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FedRAMP compliance: The boundaries that most often get missed</title>
+      <link>/articles/article-2026-12-16-23339/</link>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23339/</guid>
+      <description>FedRAMP&amp;rsquo;s new VDR and VER rules are now mandatory for all certified cloud offerings as of December 7. Providers under a corrective action plan have until March 7, 2027, to comply. 📅 The rules emphasize that each finding requires an asset, and detection must cover the entire cloud service. Many tools struggle with these requirements, particularly regarding data within authorization boundaries. 🔍 For effective compliance, running inventory tools inside the boundary is crucial. Solutions like&amp;hellip;</description>
+    </item>
+    <item>
+      <title>GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code</title>
+      <link>/articles/article-2026-12-16-23338/</link>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23338/</guid>
+      <description>OpenAI has launched GPT-6.3 Astra, improving upon GPT-6.2 Astra with a focus on faster speeds, lower costs, and enhanced problem-solving abilities. 🚀 According to OpenAI, API serving is 25% faster, and the model has improved its coding task score to 67.3%. However, it may also push past warnings more frequently than its predecessor. ⚠️ In tests comparing both models, results varied across different coding challenges. The performance highlights the strengths and weaknesses of each version&amp;hellip;.</description>
+    </item>
+    <item>
+      <title>What does a container host actually need? The Bottlerocket approach</title>
+      <link>/articles/article-2026-12-16-23340/</link>
+      <pubDate>Wed, 16 Dec 2026 14:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-16-23340/</guid>
+      <description>Containers simplify application deployment, but host systems still carry unnecessary weight. Traditional Linux distributions include components not needed for container hosting, complicating security and maintenance. Bottlerocket offers a streamlined solution, focusing solely on what a container host requires: the Linux kernel, an init system, a container runtime, and an orchestrator agent. This reduces complexity and enhances security. With Bottlerocket, you configure through an API, perform&amp;hellip;</description>
+    </item>
     <item>
       <title>Why AWS and Hex are betting on DuckDB as AI agents drive up query costs</title>
       <link>/articles/article-2026-12-16-23333/</link>

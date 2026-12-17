@@ -6,8 +6,43 @@
     <description>Recent content in Nvidia-Developer-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="/sources/nvidia-developer-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch</title>
+      <link>/articles/article-2026-12-17-23378/</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23378/</guid>
+      <description>Unlock the potential of domain-specific workflows with NVIDIA&amp;rsquo;s Nemotron 3.5 Decision model! 🤖 This new open model, with 8 billion parameters, tailors predictions to your unique taxonomy. By fine-tuning with labeled examples, accuracy can soar from 54.9% to over 91% in just one epoch. 📈 The tutorial offers a PyTorch recipe for adapting this model to financial event annotation. Requirements include NVIDIA GPUs and Transformers 5.24.1. Explore the setup and improve your decision-making&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
+      <link>/articles/article-2026-12-17-23379/</link>
+      <pubDate>Thu, 17 Dec 2026 17:39:15 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23379/</guid>
+      <description>Unlock greater precision in your computations with the new features from CUDA Core Compute Libraries (CCCL)! ⚙️ CCCL now offers float-float, double-double, and integer-based FP64 emulation. These tools help you find the right balance between numerical accuracy and performance. Explore how these enhancements can lead to significant speedups, especially in FP64-heavy workloads. For instance, the float-float option can yield up to 5x faster results! 🚀 Check out the details on CCCL&amp;rsquo;s GitHub to&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
+      <link>/articles/article-2026-12-17-23380/</link>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23380/</guid>
+      <description>🔍 Understanding business analytics is crucial for growth. An analytics agent can misinterpret data from finance, sales, and operations without consistent definitions. NVIDIA Auto-Ontology addresses this by providing reusable business context, ensuring agents use the correct metrics. This tool helps agents answer business questions accurately by mapping business concepts to data. It enables structured-data analytics and improves collaboration across systems. 📊 Learn how to build an ontology&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
+      <link>/articles/article-2026-12-17-23381/</link>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23381/</guid>
+      <description>Discover how NVIDIA&amp;rsquo;s Nemotron and OpenShell are enhancing the control and tracing of simulation agents in physical AI. 🤖 Agents can run for extended periods, making it crucial to manage their actions and permissions effectively. OpenShell provides a secure environment for agents to operate while NeMo Relay tracks their actions for accountability. This approach not only ensures safety but also aids in understanding an agent&amp;rsquo;s decisions in complex situations. #AI #Simulation #NVIDIA&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</title>
+      <link>/articles/article-2026-12-17-23382/</link>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23382/</guid>
+      <description>🚀 Streamline your diffusion model performance on RTX GPUs! This article details how to enhance inference latency in generative AI applications like text-to-image and video restoration. By using NVIDIA TensorRT RTX with Torch-TensorRT-RTX, you can achieve up to 3.30x faster image generation. The tutorial guides PyTorch developers through exporting models and compiling them without needing to restructure their pipelines. Check it out for a step-by-step approach! #AI #DeepLearning #NVIDIA&amp;hellip;</description>
+    </item>
     <item>
       <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
       <link>/articles/article-2026-12-16-23357/</link>

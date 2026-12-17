@@ -6,8 +6,22 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:29:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:39:15 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
+      <link>/articles/article-2026-12-17-23379/</link>
+      <pubDate>Thu, 17 Dec 2026 17:39:15 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23379/</guid>
+      <description>Unlock greater precision in your computations with the new features from CUDA Core Compute Libraries (CCCL)! ⚙️ CCCL now offers float-float, double-double, and integer-based FP64 emulation. These tools help you find the right balance between numerical accuracy and performance. Explore how these enhancements can lead to significant speedups, especially in FP64-heavy workloads. For instance, the float-float option can yield up to 5x faster results! 🚀 Check out the details on CCCL&amp;rsquo;s GitHub to&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality</title>
+      <link>/articles/article-2026-12-17-23384/</link>
+      <pubDate>Thu, 17 Dec 2026 17:18:42 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23384/</guid>
+      <description>🚀 Exciting advancements in AI model efficiency! Recently, Qwen4-35B-A3B has been successfully run on 12 GB NVIDIA GPUs, achieving a 500K-token context window and full FP8 coding quality. This model features 35 billion parameters, optimizing memory usage while maintaining speed. 🔍 Qwen4 employs block-sparse attention, ensuring relevant data is prioritized, which differs from previous models. It efficiently utilizes system RAM, even as it operates beyond GPU limits. This progress is available&amp;hellip;</description>
+    </item>
     <item>
       <title>Agent observability for multi-agent AI with MLflow</title>
       <link>/articles/article-2026-12-17-23366/</link>

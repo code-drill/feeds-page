@@ -6,8 +6,78 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch</title>
+      <link>/articles/article-2026-12-17-23378/</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23378/</guid>
+      <description>Unlock the potential of domain-specific workflows with NVIDIA&amp;rsquo;s Nemotron 3.5 Decision model! 🤖 This new open model, with 8 billion parameters, tailors predictions to your unique taxonomy. By fine-tuning with labeled examples, accuracy can soar from 54.9% to over 91% in just one epoch. 📈 The tutorial offers a PyTorch recipe for adapting this model to financial event annotation. Requirements include NVIDIA GPUs and Transformers 5.24.1. Explore the setup and improve your decision-making&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Meta makes the voice model that powers Muse available to developers</title>
+      <link>/articles/article-2026-12-17-23374/</link>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23374/</guid>
+      <description>🚀 Meta has released Muse Realtime Voice, its speech-to-speech model, for developers. Access is available via the Meta Model API, LiveKit, and Pipecat. While it doesn&amp;rsquo;t fully match Google&amp;rsquo;s Gemini Live 1 performance, it is competitively priced. Developers can integrate it with their own models for enhanced conversations. The model excels in reasoning and can operate in multiple languages. However, it is not a full duplex model, meaning it can&amp;rsquo;t listen and talk simultaneously. #Meta #VoiceTech&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
+      <link>/articles/article-2026-12-17-23379/</link>
+      <pubDate>Thu, 17 Dec 2026 17:39:15 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23379/</guid>
+      <description>Unlock greater precision in your computations with the new features from CUDA Core Compute Libraries (CCCL)! ⚙️ CCCL now offers float-float, double-double, and integer-based FP64 emulation. These tools help you find the right balance between numerical accuracy and performance. Explore how these enhancements can lead to significant speedups, especially in FP64-heavy workloads. For instance, the float-float option can yield up to 5x faster results! 🚀 Check out the details on CCCL&amp;rsquo;s GitHub to&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality</title>
+      <link>/articles/article-2026-12-17-23384/</link>
+      <pubDate>Thu, 17 Dec 2026 17:18:42 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23384/</guid>
+      <description>🚀 Exciting advancements in AI model efficiency! Recently, Qwen4-35B-A3B has been successfully run on 12 GB NVIDIA GPUs, achieving a 500K-token context window and full FP8 coding quality. This model features 35 billion parameters, optimizing memory usage while maintaining speed. 🔍 Qwen4 employs block-sparse attention, ensuring relevant data is prioritized, which differs from previous models. It efficiently utilizes system RAM, even as it operates beyond GPU limits. This progress is available&amp;hellip;</description>
+    </item>
+    <item>
+      <title>How global organizations are using Cisco to empower and secure every worker, anywhere work happens</title>
+      <link>/articles/article-2026-12-17-23377/</link>
+      <pubDate>Thu, 17 Dec 2026 17:00:55 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23377/</guid>
+      <description>🌐 Global organizations are transforming their workplaces with Cisco&amp;rsquo;s innovative solutions. As work becomes more decentralized, companies are adapting their infrastructure to be AI-ready. This shift includes leveraging core, edge, colocation, neocloud, and public cloud resources to enhance security and empower workers anywhere. Discover how these changes are shaping the future of work. #Cisco #FutureOfWork #AI #CloudComputing #WorkplaceInnovation</description>
+    </item>
+    <item>
+      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
+      <link>/articles/article-2026-12-17-23380/</link>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23380/</guid>
+      <description>🔍 Understanding business analytics is crucial for growth. An analytics agent can misinterpret data from finance, sales, and operations without consistent definitions. NVIDIA Auto-Ontology addresses this by providing reusable business context, ensuring agents use the correct metrics. This tool helps agents answer business questions accurately by mapping business concepts to data. It enables structured-data analytics and improves collaboration across systems. 📊 Learn how to build an ontology&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Why Elastic gives its AI a self-learning map before it investigates an alert</title>
+      <link>/articles/article-2026-12-17-23375/</link>
+      <pubDate>Thu, 17 Dec 2026 16:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23375/</guid>
+      <description>🔍 Companies are seeking &amp;ldquo;10x employees&amp;rdquo; empowered by AI to enhance productivity. Elastic aims to support Site Reliability Engineers (SREs) with its nightshift AI agent, designed to manage alerts and reduce manual toil. This helps teams focus on improving system reliability instead of chasing false positives. The nightshift agent utilizes a self-learning map and reinforcement learning to quickly identify root causes of issues. Its effectiveness lies in Elastic&amp;rsquo;s strong search capabilities and&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
+      <link>/articles/article-2026-12-17-23381/</link>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23381/</guid>
+      <description>Discover how NVIDIA&amp;rsquo;s Nemotron and OpenShell are enhancing the control and tracing of simulation agents in physical AI. 🤖 Agents can run for extended periods, making it crucial to manage their actions and permissions effectively. OpenShell provides a secure environment for agents to operate while NeMo Relay tracks their actions for accountability. This approach not only ensures safety but also aids in understanding an agent&amp;rsquo;s decisions in complex situations. #AI #Simulation #NVIDIA&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</title>
+      <link>/articles/article-2026-12-17-23382/</link>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23382/</guid>
+      <description>🚀 Streamline your diffusion model performance on RTX GPUs! This article details how to enhance inference latency in generative AI applications like text-to-image and video restoration. By using NVIDIA TensorRT RTX with Torch-TensorRT-RTX, you can achieve up to 3.30x faster image generation. The tutorial guides PyTorch developers through exporting models and compiling them without needing to restructure their pipelines. Check it out for a step-by-step approach! #AI #DeepLearning #NVIDIA&amp;hellip;</description>
+    </item>
+    <item>
+      <title>When you can see everything, why is an outage so hard to explain?</title>
+      <link>/articles/article-2026-12-17-23376/</link>
+      <pubDate>Thu, 17 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23376/</guid>
+      <description>Major software outages have surged in 2025, driven by issues like power failures and frantic patching. Cloud providers faced more than double the outages compared to previous years, impacting users and revenue. 📉 Understanding the root causes is challenging due to messy observability data. Elastic’s CEO highlighted this complexity, but companies are enhancing their observability tools to better track metrics, logs, and traces. 📊 Elastic’s new metrics engine offers faster queries and efficient&amp;hellip;</description>
+    </item>
     <item>
       <title>CSO viewpoint: 2027 sustainability trends</title>
       <link>/articles/article-2026-12-17-23362/</link>
@@ -91,6 +161,13 @@
       <pubDate>Thu, 17 Dec 2026 11:52:35 +0000</pubDate>
       <guid>/articles/article-2026-12-17-23373/</guid>
       <description>🚀 Explore how to configure and debug an emulated STM32 using CLion and an AI agent! This article details the use of Renode, an open-source framework, to quickly test firmware without needing physical hardware. It highlights a step-by-step example of running an ST sample program and fixing a HardFault in just three prompts. Key prerequisites include CLion 2026.3, STM32CubeMX, and an ARM GNU toolchain. The process is simplified with JetBrains Air for an efficient setup. 📹 Check out the four-&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Elastic and AWS accelerate the agentic AI era</title>
+      <link>/articles/article-2026-12-17-23383/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23383/</guid>
+      <description>Elastic and AWS are making strides in the agentic AI era, as highlighted at AWS re:Invent 2026. 🌐 Their collaboration aims to enhance enterprise technology, focusing on areas like security and intelligent operations. Elastic&amp;rsquo;s recent achievement of $100 million in AWS marketplace revenue underscores its growing customer base. At the event, Elastic introduced SPARK, a new framework to boost security growth for partners. The discussions emphasized that the future of enterprise AI relies on&amp;hellip;</description>
     </item>
     <item>
       <title>Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time</title>

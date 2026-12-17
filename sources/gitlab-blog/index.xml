@@ -6,8 +6,36 @@
     <description>Recent content in GitLab-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/sources/gitlab-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cap daily AI spend so no one day or person maxes out your budget</title>
+      <link>/articles/article-2026-12-17-23392/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23392/</guid>
+      <description>GitLab introduces daily caps for AI spending to help teams manage their budgets effectively. These caps limit how much each developer can use daily, preventing one person from exhausting credits too quickly. Available for GitLab Premium and Ultimate users, daily limits ensure more balanced usage throughout the month. Overrides can be applied for those who need extra capacity. Additionally, GitLab Flex allows setting specific spend controls for each capability, ensuring teams can maintain&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Find and remove risky agent skills with Skill Analyzer</title>
+      <link>/articles/article-2026-12-17-23394/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23394/</guid>
+      <description>Introducing Skill Analyzer, now in early access with GitLab 19.7! 🚀 This tool helps manage the skills your coding agents use, flagging any that may contain risky instructions like prompt injection or credential harvesting. It scans repositories, ensuring safety across multiple agent platforms. Skill Analyzer provides insights into flagged skills, allowing you to take action through an AI Governance Dashboard. Each finding includes a confidence score and a verdict on its risk level. Protect&amp;hellip;</description>
+    </item>
+    <item>
+      <title>GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage</title>
+      <link>/articles/article-2026-12-17-23391/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23391/</guid>
+      <description>🚀 GitLab has launched Secret Scanning in version 19.7, designed for improved speed and accuracy in identifying leaked credentials. 🔍 This new engine detects more real secrets while reducing false positives significantly—up to 86% fewer than previous tools. 💡 Users can customize confidence levels for findings, making it adaptable for various project needs. 📊 In tests, it performed 380% faster and uncovered 180% more secrets than its predecessor. For GitLab Ultimate users, this feature is now&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Go beyond the diff to catch breaking changes before they merge</title>
+      <link>/articles/article-2026-12-17-23393/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23393/</guid>
+      <description>🚀 GitLab 19.7 introduces a new Standard review feature designed to catch breaking changes before merging. This review process starts with the diff and expands to related code, enhancing detection of issues that may affect other services. Standard reviews can identify up to 70% more code-level findings compared to the Lite review, making it ideal for critical projects. Keep Lite review for less complex tasks, while Standard is tailored for production services and shared code. 🔍 Learn more&amp;hellip;</description>
+    </item>
     <item>
       <title>Who decides whether AI-generated code is safe to ship?</title>
       <link>/articles/article-2026-12-14-23299/</link>

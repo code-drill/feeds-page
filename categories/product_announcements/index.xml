@@ -6,8 +6,15 @@
     <description>Recent content in Product_announcements on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:07:15 +0000</lastBuildDate>
     <atom:link href="/categories/product_announcements/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster</title>
+      <link>/articles/article-2026-12-17-23386/</link>
+      <pubDate>Thu, 17 Dec 2026 21:07:15 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23386/</guid>
+      <description>🚀 OpenCode has released version 2.6.0, replacing Electron with a native Rust desktop application built on Rune. This shift claims performance improvements of up to 100x and reduces memory usage significantly. Installers are also up to 40% smaller! The new version integrates Ghostty’s terminal engine and enhances the browser experience by avoiding unnecessary startup loads. For users, these changes may lead to cost savings in session usage as well. #OpenCode #Rust #SoftwareUpdate #Performance&amp;hellip;</description>
+    </item>
     <item>
       <title>Meta makes the voice model that powers Muse available to developers</title>
       <link>/articles/article-2026-12-17-23374/</link>
@@ -42,6 +49,27 @@
       <pubDate>Thu, 17 Dec 2026 12:16:39 +0000</pubDate>
       <guid>/articles/article-2026-12-17-23372/</guid>
       <description>🎉 Exciting news for Neovim users! JetBrains has released the intellij-lsp.nvim plugin, bringing robust Java and Kotlin support to Neovim. This plugin offers features like code completions, diagnostics, and debugging support. It automatically detects Maven, Gradle, and Bazel projects, enhancing your development experience. To get started, ensure you have Neovim 0.11+ and a Java or Kotlin project. Check out the full setup instructions on GitHub! Happy coding! 🎄💻 #Neovim #Java #Kotlin #JetBrains&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Cap daily AI spend so no one day or person maxes out your budget</title>
+      <link>/articles/article-2026-12-17-23392/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23392/</guid>
+      <description>GitLab introduces daily caps for AI spending to help teams manage their budgets effectively. These caps limit how much each developer can use daily, preventing one person from exhausting credits too quickly. Available for GitLab Premium and Ultimate users, daily limits ensure more balanced usage throughout the month. Overrides can be applied for those who need extra capacity. Additionally, GitLab Flex allows setting specific spend controls for each capability, ensuring teams can maintain&amp;hellip;</description>
+    </item>
+    <item>
+      <title>GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage</title>
+      <link>/articles/article-2026-12-17-23391/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23391/</guid>
+      <description>🚀 GitLab has launched Secret Scanning in version 19.7, designed for improved speed and accuracy in identifying leaked credentials. 🔍 This new engine detects more real secrets while reducing false positives significantly—up to 86% fewer than previous tools. 💡 Users can customize confidence levels for findings, making it adaptable for various project needs. 📊 In tests, it performed 380% faster and uncovered 180% more secrets than its predecessor. For GitLab Ultimate users, this feature is now&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Go beyond the diff to catch breaking changes before they merge</title>
+      <link>/articles/article-2026-12-17-23393/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-17-23393/</guid>
+      <description>🚀 GitLab 19.7 introduces a new Standard review feature designed to catch breaking changes before merging. This review process starts with the diff and expands to related code, enhancing detection of issues that may affect other services. Standard reviews can identify up to 70% more code-level findings compared to the Lite review, making it ideal for critical projects. Keep Lite review for less complex tasks, while Standard is tailored for production services and shared code. 🔍 Learn more&amp;hellip;</description>
     </item>
     <item>
       <title>Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time</title>

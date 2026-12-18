@@ -6,8 +6,15 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:01:48 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Reading vLLM traces in Jaeger: Diagnose latency and cache hits</title>
+      <link>/articles/article-2026-12-18-23397/</link>
+      <pubDate>Fri, 18 Dec 2026 14:01:48 +0000</pubDate>
+      <guid>/articles/article-2026-12-18-23397/</guid>
+      <description>Diagnosing latency issues can be critical for performance. In a recent article, it was highlighted that Request 4 took 3.29 seconds in the vLLM queue before processing. Utilizing Jaeger traces helped identify this delay effectively. This insight aids in optimizing request handling in vLLM systems. 📊🔍 #PerformanceMonitoring #LatencyDiagnosis #Jaeger #vLLM #RedHatDeveloper</description>
+    </item>
     <item>
       <title>IllFonic on Building Halloween: The Game with AMD Ryzen Threadripper and AMD FSR</title>
       <link>/articles/article-2026-12-17-23390/</link>

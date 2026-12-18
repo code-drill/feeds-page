@@ -6,8 +6,15 @@
     <description>Recent content in DigitalOcean-Blog on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:19:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:06:01 +0000</lastBuildDate>
     <atom:link href="/sources/digitalocean-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Post-quantum progress: SSH keys and post-quantum key exchange in the Droplet Console</title>
+      <link>/articles/article-2026-12-18-23416/</link>
+      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+      <guid>/articles/article-2026-12-18-23416/</guid>
+      <description>🌐 DigitalOcean now supports post-quantum SSH keys! You can generate and add the new mldsa44-ed25519 keys to your account using OpenSSH. 🔒 To use these keys with your Droplet, it must run OpenSSH 10.6 or newer. Currently, you&amp;rsquo;ll need to connect with a non-post-quantum key and install OpenSSH manually. 💻 The Droplet Console also uses hybrid post-quantum key exchange for added security against future quantum threats. For more details on setup and changes, check out DigitalOcean&amp;rsquo;s latest updates!&amp;hellip;</description>
+    </item>
     <item>
       <title>Host apps and agents on DigitalOcean from the Stripe CLI</title>
       <link>/articles/article-2026-12-15-23329/</link>

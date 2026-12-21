@@ -6,8 +6,43 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:30:00 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI’s GPT-6.2 Cyber can now patch software without access to source code</title>
+      <link>/articles/article-2026-12-21-23446/</link>
+      <pubDate>Mon, 21 Dec 2026 20:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23446/</guid>
+      <description>🚀 OpenAI has launched GPT-6.2 Cyber, a model designed to patch software without needing source code. The tool can identify vulnerabilities in compiled software and apply fixes directly, with successful testing on devices like routers. Initially available to select clients via the Daybreak Red program, it&amp;rsquo;s also offered through Amazon Bedrock. OpenAI emphasizes the importance of cautious updates, encouraging teams to analyze changes before release. Companies like Netgear and Intel are looking&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Deploying durable Kubernetes in the AI era</title>
+      <link>/articles/article-2026-12-21-23447/</link>
+      <pubDate>Mon, 21 Dec 2026 20:22:23 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23447/</guid>
+      <description>🚀 Kubernetes is just the beginning. In a recent podcast with Paul Zerdilas Herrera from Nutanix, we explored challenges teams face in maintaining their Kubernetes clusters. Many organizations fall into the trap of adding numerous tools, leading to update complications and degraded performance over time. For those considering a vendor, it’s crucial to choose one that supports &amp;lsquo;pure upstream&amp;rsquo; to avoid vendor lock-in. Additionally, integrating VMs with Kubernetes can streamline management&amp;hellip;.</description>
+    </item>
+    <item>
+      <title>Malicious Qwen4 model on Hugging Face targets coding agents</title>
+      <link>/articles/article-2026-12-21-23448/</link>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23448/</guid>
+      <description>🚨 A recent security report by JFrog highlights a malicious Qwen4 model on Hugging Face that targets coding agents. If you downloaded the &amp;ldquo;uncensored&amp;rdquo; version from the repository AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF, your device may be compromised. The model contained hidden prompt injection attacks that installed spyware, allowing unauthorized access to sensitive information. OpenCode users are particularly at risk due to the tool names used in the attack. Hugging Face has since disabled&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Anthropic’s Claude can now design 3D objects and simulate how they work</title>
+      <link>/articles/article-2026-12-21-23450/</link>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23450/</guid>
+      <description>🚀 Anthropic has launched Claude 3D Builds, enabling users to design and simulate 3D objects directly in Claude. This new feature allows for direct manipulation of CAD models, making it easier to visualize and test mechanical assemblies before production. Users can upload designs, request changes, and even interact with moving parts in simulations. Once completed, files can be downloaded for use in CAD or 3D printing software, complete with assembly instructions. This innovation aims to&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind</title>
+      <link>/articles/article-2026-12-21-23449/</link>
+      <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23449/</guid>
+      <description>📢 Anthropic has launched Claude Opus 5.6 and Sonnet 5.6, claiming these models are smarter for coding and professional tasks. Opus 5.6 leads benchmarks with a score of 65, surpassing Fable 5.2. Sonnet 5.6 scores 59, matching Gemini 4 Neon. Both models outperform previous releases from OpenAI and Google. Additionally, Anthropic introduced Claude 3D Builds for designing 3D objects, available in beta for Pro, Max, and Ultra plans. Pricing remains unchanged, with bonuses for users on select plans&amp;hellip;</description>
+    </item>
     <item>
       <title>Your traces look fine. Your context propagation is broken.</title>
       <link>/articles/article-2026-12-21-23435/</link>

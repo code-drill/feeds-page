@@ -6,8 +6,29 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:30:00 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Your traces look fine. Your context propagation is broken.</title>
+      <link>/articles/article-2026-12-21-23435/</link>
+      <pubDate>Mon, 21 Dec 2026 16:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23435/</guid>
+      <description>🚀 Context is crucial in service communication. Each request needs a trace ID to maintain connection across services. 🔍 An open-source tool has been developed to measure context propagation across various languages and protocols. This helps ensure observability tools like Datadog and New Relic function correctly. 💡 The tool specifically addresses concerns about whether context survives different protocols, revealing that factors like language, tracer, and client libraries play significant&amp;hellip;</description>
+    </item>
+    <item>
+      <title>DCEVM: Change the Class, Keep the Process</title>
+      <link>/articles/article-2026-12-21-23444/</link>
+      <pubDate>Mon, 21 Dec 2026 15:29:30 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23444/</guid>
+      <description>🚀 DCEVM enhances the HotSwap feature in Java, allowing more extensive code changes without restarting applications. It enables structural edits, like adding fields or methods, overcoming traditional HotSwap limitations. This technology is integrated into JetBrains Runtime (JBR) for smoother development. DCEVM is essential for developers looking to optimize their workflow! 🔧💻 #Java #DCEVM #HotSwap #JetBrains #SoftwareDevelopment</description>
+    </item>
+    <item>
+      <title>Bridging the Frontier With Efficiency: Self-Hosting Junie Lite</title>
+      <link>/articles/article-2026-12-21-23445/</link>
+      <pubDate>Mon, 21 Dec 2026 15:01:01 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23445/</guid>
+      <description>🚀 Exciting developments in AI software with the launch of Junie Lite! This free tier utilizes the open Qwen3.6-27B model on JetBrains&amp;rsquo; infrastructure. Key optimizations like routing, caching, and speculative decoding have boosted throughput by 3.3× without sacrificing quality. The article explains how smaller models can efficiently handle routine tasks, leaving complex problems to frontier models. #AI #SoftwareDevelopment #JetBrains #JunieLite #OpenSource</description>
+    </item>
     <item>
       <title>Reading vLLM traces in Jaeger: Diagnose latency and cache hits</title>
       <link>/articles/article-2026-12-18-23397/</link>

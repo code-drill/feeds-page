@@ -6,8 +6,36 @@
     <description>Recent content in The-New-Stack on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:30:00 +0000</lastBuildDate>
     <atom:link href="/sources/the-new-stack/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Your traces look fine. Your context propagation is broken.</title>
+      <link>/articles/article-2026-12-21-23435/</link>
+      <pubDate>Mon, 21 Dec 2026 16:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23435/</guid>
+      <description>🚀 Context is crucial in service communication. Each request needs a trace ID to maintain connection across services. 🔍 An open-source tool has been developed to measure context propagation across various languages and protocols. This helps ensure observability tools like Datadog and New Relic function correctly. 💡 The tool specifically addresses concerns about whether context survives different protocols, revealing that factors like language, tracer, and client libraries play significant&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Every major cloud now has an MCP server, and each one logs agent actions differently</title>
+      <link>/articles/article-2026-12-21-23436/</link>
+      <pubDate>Mon, 21 Dec 2026 16:16:13 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23436/</guid>
+      <description>Every major cloud provider now offers a Model Context Protocol (MCP) server, but each logs agent actions differently. A recent review highlights the complexities security teams face, needing to understand agent identity, access, and audit trails before any changes occur. 🌐🔍 AWS, Google, and Microsoft each have unique logging methods for their MCP servers, influencing how agent actions are recorded and monitored. Understanding these differences is crucial for maintaining security in cloud&amp;hellip;</description>
+    </item>
+    <item>
+      <title>JetBrains says the IDE is “going away.” Here’s what it’s building instead.</title>
+      <link>/articles/article-2026-12-21-23437/</link>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23437/</guid>
+      <description>JetBrains has announced that traditional IDEs are evolving. According to their recent blog post, AI is changing how developers engage with software, leading to less time spent in conventional IDEs. To adapt, JetBrains is developing JetBrains Focus, a new interface that integrates multiple programming languages and tools, launching in early access next year. This will include a free version with essential features and optional plugins for advanced capabilities. Additionally, JetBrains is&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Scanning more won’t save security teams from the AI vulnerability surge</title>
+      <link>/articles/article-2026-12-21-23438/</link>
+      <pubDate>Mon, 21 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23438/</guid>
+      <description>The rise of AI is driving a surge in software vulnerabilities, making traditional vulnerability management increasingly challenging. 🚀 As software development accelerates and open-source components dominate, the time to exploit vulnerabilities is shortening. AI is not only discovering these vulnerabilities faster but also enabling quicker software deployment. ⚡ Security teams must adapt their strategies, focusing on distinguishing between vulnerable and truly risky aspects, rather than&amp;hellip;</description>
+    </item>
     <item>
       <title>Store and query sensor data in Python without running a database</title>
       <link>/articles/article-2026-12-21-23431/</link>

@@ -6,8 +6,29 @@
     <description>Recent content in Security_compliance on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:39:20 +0000</lastBuildDate>
     <atom:link href="/categories/security_compliance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PQC Readiness: How Post-Quantum TLS Protects Your Heroku Apps</title>
+      <link>/articles/article-2026-12-21-23442/</link>
+      <pubDate>Mon, 21 Dec 2026 17:39:20 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23442/</guid>
+      <description>The transition to post-quantum cryptography (PQC) is gaining momentum. NIST has finalized the ML-KEM standard, with support from Go and OpenSSL. This shift is crucial as current encryption may not withstand future quantum attacks. Heroku apps can enhance security by upgrading to TLS 1.3 with hybrid key exchanges. It&amp;rsquo;s essential to assess the longevity of your data; short-lived data may not need immediate protection, but sensitive information requires urgent action. The NSA&amp;rsquo;s upcoming advisory&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Every major cloud now has an MCP server, and each one logs agent actions differently</title>
+      <link>/articles/article-2026-12-21-23436/</link>
+      <pubDate>Mon, 21 Dec 2026 16:16:13 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23436/</guid>
+      <description>Every major cloud provider now offers a Model Context Protocol (MCP) server, but each logs agent actions differently. A recent review highlights the complexities security teams face, needing to understand agent identity, access, and audit trails before any changes occur. 🌐🔍 AWS, Google, and Microsoft each have unique logging methods for their MCP servers, influencing how agent actions are recorded and monitored. Understanding these differences is crucial for maintaining security in cloud&amp;hellip;</description>
+    </item>
+    <item>
+      <title>Scanning more won’t save security teams from the AI vulnerability surge</title>
+      <link>/articles/article-2026-12-21-23438/</link>
+      <pubDate>Mon, 21 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-21-23438/</guid>
+      <description>The rise of AI is driving a surge in software vulnerabilities, making traditional vulnerability management increasingly challenging. 🚀 As software development accelerates and open-source components dominate, the time to exploit vulnerabilities is shortening. AI is not only discovering these vulnerabilities faster but also enabling quicker software deployment. ⚡ Security teams must adapt their strategies, focusing on distinguishing between vulnerable and truly risky aspects, rather than&amp;hellip;</description>
+    </item>
     <item>
       <title>Developers hand agents a human’s credentials. Then the logs say the human did it.</title>
       <link>/articles/article-2026-12-20-23430/</link>

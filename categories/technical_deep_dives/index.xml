@@ -6,8 +6,22 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:22:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:48:03 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through</title>
+      <link>/articles/article-2026-12-22-23460/</link>
+      <pubDate>Tue, 22 Dec 2026 17:48:03 +0000</pubDate>
+      <guid>/articles/article-2026-12-22-23460/</guid>
+      <description>Replit recently shared insights on its new billing system, Bookie, which utilizes AI agents to enhance efficiency. 🤖💻 These agents have successfully reduced database statements for billing by 77%. However, this improvement introduced a potential billing error that could go unnoticed. ⚠️ To ensure accuracy, Replit engineers developed a benchmarking tool called Slatebench to simulate various spending patterns and validate changes. 📊 The transition highlighted the balance between performance and&amp;hellip;</description>
+    </item>
+    <item>
+      <title>The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped</title>
+      <link>/articles/article-2026-12-22-23463/</link>
+      <pubDate>Tue, 22 Dec 2026 15:30:00 +0000</pubDate>
+      <guid>/articles/article-2026-12-22-23463/</guid>
+      <description>In AI-assisted development, retry logic may seem robust but can sidestep crucial limits. 🛠️ This article highlights a scenario where an agent repeatedly retries failed requests without proper recovery. When the failure is not temporary, the system risks exceeding its execution budget. 🔄 It emphasizes the importance of refining the retry mechanism to ensure it respects defined constraints, preventing unintended resource consumption. 📉 #AI #SoftwareDevelopment #RetryLogic #TechInsights&amp;hellip;</description>
+    </item>
     <item>
       <title>Deploying durable Kubernetes in the AI era</title>
       <link>/articles/article-2026-12-21-23447/</link>

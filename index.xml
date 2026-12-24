@@ -6,8 +6,15 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:25:48 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch</title>
+      <link>/articles/article-2026-12-23-23481/</link>
+      <pubDate>Wed, 23 Dec 2026 22:25:48 +0000</pubDate>
+      <guid>/articles/article-2026-12-23-23481/</guid>
+      <description>📊 VectorWare has released performance benchmarks showing that ordinary Rust code can outperform hand-tuned CUDA on Nvidia GPUs by up to 18%. The Rust library, hyalite, was optimized with just two changes and surpassed the CUDASW++ 4.0 library in several tests. Notably, it showed better power efficiency, consuming 6% to 14% less power on select models. However, it&amp;rsquo;s important to note that these results are based on VectorWare’s testing and focus only on core database searches. #Rust #CUDA&amp;hellip;</description>
+    </item>
     <item>
       <title>NoteStradamus: Notes to Predict Closed LLM Behavior</title>
       <link>/articles/article-2026-12-23-23480/</link>

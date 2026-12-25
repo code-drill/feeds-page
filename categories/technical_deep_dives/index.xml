@@ -6,8 +6,15 @@
     <description>Recent content in Technical_deep_dives on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:25:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:09:27 +0000</lastBuildDate>
     <atom:link href="/categories/technical_deep_dives/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead</title>
+      <link>/articles/article-2026-12-25-23487/</link>
+      <pubDate>Fri, 25 Dec 2026 20:09:27 +0000</pubDate>
+      <guid>/articles/article-2026-12-25-23487/</guid>
+      <description>AI coding agents face unique challenges when debugging Ruby applications. When using shell tools, hitting a breakpoint can lead to indefinite waiting if not handled correctly. 🐞 To address this, Ruby 4.1 introduces a batch mode for its debugger, rdbg, allowing agents to set breakpoints and run commands in one shell invocation. This change aims to streamline the debugging process. 🔧 However, complications can arise, as demonstrated by a recent test where an agent unintentionally debugged Rake&amp;hellip;</description>
+    </item>
     <item>
       <title>Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch</title>
       <link>/articles/article-2026-12-23-23481/</link>

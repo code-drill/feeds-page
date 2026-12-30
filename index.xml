@@ -6,8 +6,15 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:18:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:16:11 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.</title>
+      <link>/articles/article-2026-12-30-23512/</link>
+      <pubDate>Wed, 30 Dec 2026 20:16:11 +0000</pubDate>
+      <guid>/articles/article-2026-12-30-23512/</guid>
+      <description>ByteDance recently faced scrutiny over a critical flaw in its open-source AI agent, UI-TARS. Despite merging a security fix on GitHub six months ago, the patched versions were not published on npm, leaving two MCP servers vulnerable. This flaw has a severity score of 10/10, allowing unauthorized access to execute commands and manipulate files. Over 24,000 downloads occurred during this time, raising concerns about potential exposure. The vulnerability stems from a change in the mcp-http-&amp;hellip;</description>
+    </item>
     <item>
       <title>A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.</title>
       <link>/articles/article-2026-12-30-23507/</link>

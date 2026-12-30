@@ -6,8 +6,15 @@
     <description>Recent content on Daily Tech Articles Feed</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:28:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:55:45 +0000</lastBuildDate>
     <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called</title>
+      <link>/articles/article-2026-12-29-23504/</link>
+      <pubDate>Tue, 29 Dec 2026 22:55:45 +0000</pubDate>
+      <guid>/articles/article-2026-12-29-23504/</guid>
+      <description>Vercel has addressed a significant bug in its open-source AI SDK that caused delays in Node.js health checks. Under specific conditions, a single chat request could stall unrelated requests for over 8 seconds. 🚦 Contributor Nick Oates shared that processing a large message led to this issue, but after the fix, delays dropped to just 197 milliseconds. The updates are included in SDK versions 7.1.22 and 6.0.355. 🔧 This enhancement allows developers to require user approval for sensitive&amp;hellip;</description>
+    </item>
     <item>
       <title>Should you still roll your own AI SRE?</title>
       <link>/articles/article-2026-12-29-23498/</link>
